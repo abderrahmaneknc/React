@@ -1,9 +1,13 @@
-import logo from "./logo.svg";
+// import logo from "./logo.svg";
 import "./App.css";
-import FirstComponent from "./first";
+// import FirstComponent from "./first";
+import HeaderComponent from "./header";
+import PostComponent from "./post";
+import SideComponent from "./side";
 function App() {
   return (
     <div className="App">
+      {/*{" "}
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
@@ -18,7 +22,21 @@ function App() {
         >
           Learn React
         </a>
-      </header>
+      </header>{" "}
+      */}
+      <HeaderComponent />
+      <div className="main" style={{}}>
+        <div style={{ width: "100%" }}>
+          <PostComponent />
+          <PostComponent />
+          <PostComponent />
+          <PostComponent />
+          <PostComponent />
+          <PostComponent />
+        </div>
+
+        <SideComponent />
+      </div>
     </div>
   );
 }
