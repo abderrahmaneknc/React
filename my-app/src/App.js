@@ -27,12 +27,17 @@ function App() {
       <HeaderComponent />
       <div className="main" style={{}}>
         <div style={{ width: "100%" }}>
-          <PostComponent />
-          <PostComponent />
-          <PostComponent />
-          <PostComponent />
-          <PostComponent />
-          <PostComponent />
+          <PostComponent
+            title="hellow abdou"
+            secondeTitle={"abdouuuuuuu"}
+            content={"hhhhh"}
+          />
+          <PostComponent
+            title="barcelon spain "
+            secondeTitle={"messi  "}
+            content={"visca barca "}
+          />
+          <PostComponent title="slm knc" content={"54545458512"} />
         </div>
 
         <SideComponent />

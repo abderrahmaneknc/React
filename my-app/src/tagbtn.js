@@ -1,3 +1,3 @@
-export default function TagBtn() {
-  return <button className={"btn"}>click me</button>;
+export default function TagBtn({ children }) {
+  return <button className={"btn"}>{children}</button>;
 }

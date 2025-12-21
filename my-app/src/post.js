@@ -1,12 +1,13 @@
-export default function PostComponent() {
+export default function PostComponent({ title, secondeTitle, content }) {
   return (
     <div className={"post"}>
       <div>
-        <h3>this is post title </h3>
+        <h3>{title}</h3>
+        <h6>{secondeTitle} </h6>
       </div>
       <hr></hr>
       <div>
-        <p>this is post body</p>
+        <p>{content}</p>
       </div>
     </div>
   );
